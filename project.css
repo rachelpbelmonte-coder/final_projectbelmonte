@@ -1,0 +1,13 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-image: url(picc.jpg);
+}
+li{
+    text-align: center;
+    padding: 25px;
+    font-size: large;
+    font-weight: bold;
+}
